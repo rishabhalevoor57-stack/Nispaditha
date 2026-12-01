@@ -29,6 +29,13 @@
       "when": 1795530762962,
       "tag": "0003_allow_branch_sku_reuse",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796107318912,
+      "tag": "0004_fix_branch_transfer_stock_history_types",
+      "breakpoints": true
     }
   ]
 }
